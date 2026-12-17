@@ -1,0 +1,28 @@
+{
+  "algoritma": "Regresi Linear Berganda + preprocessing (StandardScaler & OneHotEncoder)",
+  "dataset": "insurance.csv",
+  "jumlah_data": 1338,
+  "metrik": {
+    "MAE": 4181.19,
+    "RMSE": 5796.28,
+    "R2": 0.7836
+  },
+  "rentang": {
+    "age": [
+      18,
+      64
+    ],
+    "bmi": [
+      15.96,
+      53.13
+    ],
+    "children": [
+      0,
+      5
+    ]
+  },
+  "rata_charges_smoker": {
+    "Perokok": 32050.23,
+    "Bukan perokok": 8434.27
+  }
+}

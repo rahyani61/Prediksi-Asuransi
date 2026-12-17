@@ -22,4 +22,4 @@ pip install -r requirements.txt
 streamlit run app.py
 Aplikasi online
 
-ISI_LINK_STREAMLIT
+https://rahyani61-prediksi-asuransi-app-zxukl1.streamlit.app/
